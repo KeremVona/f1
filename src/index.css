@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Enable class-based dark mode toggling */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
